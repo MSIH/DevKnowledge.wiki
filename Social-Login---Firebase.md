@@ -1,9 +1,13 @@
 https://firebase.google.com/docs/auth/
-Android - https://firebase.google.com/docs/auth/android/manage-users
-iOS - https://firebase.google.com/docs/auth/ios/manage-users
-Web - https://firebase.google.com/docs/auth/web/manage-users
+* Android - https://firebase.google.com/docs/auth/android/manage-users
+* iOS - https://firebase.google.com/docs/auth/ios/manage-users
+* Web - https://firebase.google.com/docs/auth/web/manage-users
 
 Firebase Authentication provides backend services, easy-to-use SDKs, and ready-made UI libraries to authenticate users to your app. It supports authentication using passwords, popular federated identity providers like Google, Facebook and Twitter, and more. Firebase Authentication integrates tightly with other Firebase services, and it leverages industry standards like OAuth 2.0 and OpenID Connect, so it can be easily integrated with your custom backend. 
+
+The recommended way to track the current state of the Firebase Auth instance is by using listeners (also called "observers" in JavaScript). An Auth listener gets notified any time something relevant happens to the Auth object. See Managing Users (iOS, Android, web).
+
+An auth listener gets notified in the following situations:
 
 * The Auth object finishes initializing and a user was already signed in from a previous session, or has been redirected from an identity provider's sign-in flow
 * A user signs in (the current user is set)
@@ -13,7 +17,7 @@ Firebase Authentication provides backend services, easy-to-use SDKs, and ready-m
 * The user re-authenticates: some actions require that the user's credentials are recently issued; such actions include deleting an account, setting a primary email address, and changing a password. Instead of signing out the user and then signing in the user again, get new credentials from the user, and pass the new credentials to the reauthenticate method of the User object.
 
 
-Auth tokens
+### Auth tokens
 
 When you perform authentication with Firebase, there are three kinds of auth tokens you might encounter:
 
