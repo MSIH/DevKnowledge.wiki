@@ -9,6 +9,8 @@ Using solid coding techniques and good programming practices to create high-qual
 https://msdn.microsoft.com/en-us/library/aa291591(v=vs.71).aspx
 
 # JAVA
+https://www.dmoz.org//Computers/Programming/Languages/Java/Coding_Standards/
+https://google.github.io/styleguide/javaguide.html
 
 # Swift
 
