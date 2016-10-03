@@ -7,3 +7,5 @@ GeoFire is set of open-source libraries for JavaScript, Objective-C, and Java th
 
 
 The Firebase database does not allow you to query on more than one field. Which is a problem with location data, which is normally stored as longitude and latitude.
+
+https://www.tutorialspoint.com/firebase/firebase_filtering_data.htm
